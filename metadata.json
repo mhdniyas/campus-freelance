@@ -1,0 +1,8 @@
+{
+  "name": "Campus Freelance",
+  "description": "A digital freelance marketplace connecting verified college students with clients for affordable, professional design, development, media, and creative services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
